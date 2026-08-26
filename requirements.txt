@@ -1,0 +1,4 @@
+# Only two external libraries are needed.
+# csv and sqlite3 come built into Python, so they are not listed here.
+requests>=2.31
+beautifulsoup4>=4.12
